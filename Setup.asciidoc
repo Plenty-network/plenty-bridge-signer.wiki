@@ -134,6 +134,7 @@ This configuration sample targets edo2net contracts. It way be outdated by the t
 docker run -d --name signer_node --network="signer" \
 -v signer_volume:/Data/:rw \
 -p 127.0.0.1:5000:80 \
+--restart unless-stopped \
 --env-file signer.env \
 benderlabs/wrap.signer:v0.6.2
 ----
